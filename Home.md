@@ -154,18 +154,6 @@ export WORK_LMT_USER=pipeline_web
 
 ## 🆘 Getting Help
 
-### Documentation
-
-- [Workflow Guide](./workflow.md) - Learn how to use the system
-- [API Reference](./api-reference.md) - Technical documentation
-- [Development Guide](./development-guide.md) - For contributors
-
-### Support
-
-- **Email**: lmt-support@umass.edu
-- **Issues**: [GitHub Issues](https://github.com/your-org/pipeline_web/issues)
-- **Documentation**: [Full Documentation](./README.md)
-
 ### Common Issues
 
 - **Login Problems**: Check your PID and password
