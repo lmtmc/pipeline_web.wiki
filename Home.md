@@ -4,6 +4,8 @@
 
 LMT Pipeline Web is a comprehensive web-based interface for managing Large Millimeter Telescope (LMT) pipeline jobs and configurations. Built with Flask and Dash, it provides astronomers and researchers with an intuitive way to manage their observational data processing workflows.
 
+The system leverages lmtoy_dispatch to coordinate job submissions via lmtoy_Run, enabling seamless job management and execution within the LMT's Unity environment.
+
 ## 🎯 Key Features
 
 - **🔐 PID-based Authentication**: Secure login using Project IDs with CSV-based user management
