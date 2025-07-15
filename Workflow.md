@@ -270,5 +270,3 @@ Runfiles contain configuration parameters for pipeline processing:
 4. **Document Process**: Record processing steps
 
 ---
-
-**Next Steps**: Check out the [API Reference](./api-reference.md) for technical details or the [Examples](./examples/) for practical usage scenarios.
