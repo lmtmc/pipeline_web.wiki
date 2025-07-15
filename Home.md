@@ -177,5 +177,3 @@ export WORK_LMT_USER=pipeline_web
 - 🔗 For long-running or robust background monitoring, a dedicated background worker (like Celery or a cron job) is recommended
 
 ---
-
-**Ready to get started?** Check out the [Workflow Guide](./workflow.md) to learn how to use the system effectively.
