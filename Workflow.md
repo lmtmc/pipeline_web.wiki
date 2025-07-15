@@ -1,5 +1,3 @@
-# Welcome to the pipeline_web wiki!
-
 ##  Pipeline_web workflow
 ### 1. Session Management
 User logs in (handled by Flask-Login).
