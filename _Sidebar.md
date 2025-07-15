@@ -4,11 +4,6 @@ Pipeline_web Workflow
 - [[API Reference]]
 - [[Development Guide]]
 
-## 🛠️ Tools
-
-- [[Build Instructions]]
-- [[Deployment]]
-
 ## 🧪 Examples
 
 - [[Example 1]]
