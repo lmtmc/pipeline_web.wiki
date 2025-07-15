@@ -1,6 +1,6 @@
 Pipeline_web Workflow
 - [[Home]]
-- [[Getting Started]]
+- [[Workflow]]
 - [[API Reference]]
 - [[Development Guide]]
 
