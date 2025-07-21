@@ -18,6 +18,15 @@ The system leverages lmtoy_dispatch to coordinate job submissions via lmtoy_Run,
 - **🔗 SSH Integration**: Seamless remote command execution
 - **📧 Email Notifications**: Automated job status notifications
 
+## 👥 Designed For
+- ** PIs & Data Analysts: Simplifies common data reduction workflows
+
+- ** New Users: Lowers the barrier to using lmtoy by avoiding SSH and command-line interaction
+
+- ** System Admins: Offers tools to manage access and user credentials
+
+- ** Developers: Modular, extensible design based on Flask and Dash
+
 ## 🚀 Quick Start
 
 ### Prerequisites
